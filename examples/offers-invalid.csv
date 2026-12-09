@@ -1,0 +1,4 @@
+airline_code,flight_number,origin,destination,departure_at,arrival_at,fare_code,price,fare_terms
+ZZ,CSV901,SVO,KZN,2030-01-22T11:00:00+03:00,2030-01-22T12:40:00+03:00,BASIC,5100.00,Ручная кладь
+ZZ,CSV901,SVO,KZN,2030-01-22T11:00:00+03:00,2030-01-22T12:40:00+03:00,BASIC,5200.00,Повтор тарифа
+ZZ,CSV902,SVO,KZN,2030-01-22T11:00:00+03:00,2030-01-22T12:40:00+03:00,FLEX,7300.555,Некорректная точность
